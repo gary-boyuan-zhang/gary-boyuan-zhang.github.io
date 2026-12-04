@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.nav != 'home' %}{{ page.title }} · {% endif %}{{ site.data.profile.name }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="#FCFCFA">
+<meta property="og:title" content="{{ page.title }} · Boyuan Zhang">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ site.url }}/images/profile.jpg">
+<link rel="canonical" href="{{ site.url }}{{ page.permalink }}">
+<link rel="icon" href="{{ site.baseurl }}/assets/favicon.svg" type="image/svg+xml">
+<script src="{{ site.baseurl }}/assets/js/theme-init.js"></script>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/v2.css">
+<script defer src="{{ site.baseurl }}/assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include v2-header.html %}
+<main id="main" class="container">{{ content }}</main>
+{% include v2-footer.html %}
+</body></html>

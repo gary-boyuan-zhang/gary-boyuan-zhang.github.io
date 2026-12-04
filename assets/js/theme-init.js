@@ -1,0 +1,1 @@
+(()=>{let preference;try{preference=localStorage.getItem('bz-theme')}catch{};document.documentElement.dataset.theme=['light','dark'].includes(preference)?preference:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();

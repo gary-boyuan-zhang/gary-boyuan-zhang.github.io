@@ -1,0 +1,17 @@
+- title: Post-Eviction Mobility Patterns in Los Angeles County
+  affiliation: Stanford Law School · Deborah L. Rhode Center
+  credits: With Aviv Caspi
+  description: Studying residential displacement and mobility patterns following eviction using large-scale geospatial location data.
+- title: Kidney Allocation and Transplant-Center Decision-Making
+  affiliation: Stanford University
+  credits: With Itai Ashlagi
+  description: Exploring kidney allocation policies and transplant-center decision-making.
+- title: Automated Discovery of Difference-in-Differences
+  affiliation: New York University
+  credits: With William Herlands, Edward McFowland, and Daniel Neill
+  description: Exploring automated discovery of difference-in-differences settings using subset scanning to identify heterogeneous discontinuities and appropriate comparison subsets.
+- title: A Regularized Adjusted Expected Goal Plus-Minus Model for Soccer
+  affiliation: Carnegie Mellon University · SURE
+  credits: With Edvin Tran Hoac and Phong Hoang
+  description: Developing regularized player-evaluation models that incorporate box-score-informed priors to estimate contributions to expected goals.
+  url: https://github.com/gary-boyuan-zhang/Soccer-RAxGPM
