@@ -35,3 +35,7 @@
 
 /* Personal page: a single compact introductory heading. */
 h1.personal-lead{font-size:clamp(24px,3vw,30px);line-height:1.45;letter-spacing:-.015em;margin:0 0 14px}
+
+/* Orienteering accents: decorative emoji with compact navigation spacing. */
+.nav-compass{font-size:.9em;vertical-align:baseline;display:inline-block}.header-inner nav a{white-space:nowrap}.personal-emoji{font-size:.75em;vertical-align:baseline;white-space:nowrap}
+@media(max-width:390px){.header-inner nav{gap:9px;flex-wrap:wrap;justify-content:center}}
