@@ -5,5 +5,5 @@
 <p class="venue">{{ pub.venue }}</p>
 <p class="pub-summary">{{ pub.summary }}</p>
 <div class="resource-links">{% for link in pub.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</div>
-{% if page.nav == 'research' %}<details><summary>Research summary</summary><p>{{ pub.detail }}</p></details>{% endif %}
+{% if page.nav == 'research' %}<details><summary>Research summary</summary>{{ pub.detail | markdownify }}</details>{% endif %}
 <details class="bibtex"><summary>BibTeX</summary><div class="bibtex-inner"><pre>{{ pub.bibtex | escape }}</pre><button class="copy-bib" type="button">Copy citation</button><span class="copy-status" role="status"></span></div></details></div></article>

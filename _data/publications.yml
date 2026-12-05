@@ -6,8 +6,13 @@
   - Wesley Tansey
   venue: NeurIPS 2026
   featured: true
-  summary: We develop empirical Bayes methods for detecting individual treatment responders and controlling the false discovery rate, even in settings where latent treatment effects are not identifiable.
-  detail: The causal two-groups model extends the classical two-groups model to observational treatment settings. We study an identifiable additive-effect model and an unidentifiable nonparametric model, develop procedures for responder selection, and construct intervals for causal estimands in the latter setting.
+  summary: What can we learn about individual treatment responses when response status is unobserved? We develop a causal empirical Bayes framework that enables statistically principled responder selection and partial identification of causal effects, even when the underlying model is unidentifiable.
+  detail: |
+    When only an unknown subset of treated individuals experiences a treatment effect, distinguishing responders from nonresponders and estimating the magnitude of their effects becomes a challenging causal inference problem.
+
+    We introduce the causal two-groups (C2G) model, extending classical empirical Bayes multiple testing to settings with confounding and latent treatment response. We establish identifiability under a semiparametric additive-effect model and show that, even without point identification in the fully nonparametric model, meaningful statistical inference remains possible.
+
+    Our results include responder selection with false discovery rate guarantees, sharp bounds on causal effects, and robustness to certain forms of unmeasured confounding. We demonstrate the framework through simulations and an application to cancer immunotherapy.
   links:
   - label: OpenReview
     url: https://openreview.net/forum?id=C3vudFgQi2
