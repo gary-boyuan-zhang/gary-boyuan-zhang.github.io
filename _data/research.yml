@@ -5,14 +5,8 @@
   long: I am interested in developing statistical and machine learning methods for causal inference in settings involving complex nuisance functions, high-dimensional covariates, and heterogeneous treatment effects. In particular, I am interested in how flexible machine learning methods can be combined with principled statistical frameworks to enable reliable estimation and inference for causal quantities, including direct and indirect effects.
   tags: Semiparametric inference · Robust estimation · Causal mediation
 - id: ai-evaluation
-  title: Causal Evaluation of AI Systems
-  question: How can we evaluate the real-world effectiveness of AI beyond predictive performance?
-  short: Developing causal and statistical methods to evaluate the effectiveness of AI systems and understand their impacts on human decision-making.
-  long: I am interested in the statistical and causal challenges that arise when evaluating AI systems in real-world environments. Rather than focusing solely on predictive performance, I seek to understand how AI systems affect human decisions and downstream outcomes. Of particular interest are settings where AI deployment changes decision-making behavior and the observed data, or where evaluation must rely on limited information from existing studies.
-  tags: Human–AI decision-making · Causal evaluation · Partial identification
-- id: evolving-interventions
-  title: Evaluation of Evolving Interventions
-  question: How can we evaluate interventions that evolve as new evidence becomes available?
-  short: Exploring statistical methods for evaluating evolving and personalized interventions, with interests in sequential experimentation and comparisons across successive intervention versions.
-  long: Many modern interventions are designed using learning algorithms and evolve as additional data, evidence, and technological improvements become available. I am interested in developing statistical frameworks for evaluating such interventions, particularly in settings where successive versions are evaluated through sequential experiments. My interests include causal estimands, efficient estimation, and statistical inference for understanding changes in intervention effectiveness over time.
-  tags: Clinical trials · Personalized interventions · Sequential experimentation
+  title: Causal Evaluation of Learning Systems and Interventions
+  question: How can we reliably evaluate learning systems and interventions in complex and evolving environments?
+  short: Developing statistical and causal frameworks for evaluating learning systems and interventions, with interests in human–AI decision-making, real-world effectiveness, and evaluation in evolving environments.
+  long: I am interested in developing statistical and causal frameworks for evaluating learning systems and interventions beyond predictive performance. In particular, I seek to understand how these systems affect human decision-making and downstream outcomes, and how their effectiveness changes as they evolve with new data and evidence. My interests include evaluation under limited information, human–AI interactions, and sequential experimentation.
+  tags: AI evaluation · Human–AI decision-making · Partial identification · Sequential experimentation

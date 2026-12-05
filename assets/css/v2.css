@@ -32,3 +32,6 @@
 .home-intro .profile-links{gap:6px 15px}
 @media(max-width:650px){.home-intro .intro{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:14px;align-items:start;margin-bottom:16px}.home-intro .intro>.portrait{grid-column:2;grid-row:1;float:none;width:110px;margin:3px 0 0;align-self:start}.home-intro .intro>.identity{grid-column:1;grid-row:1}.home-intro .keywords{margin-top:12px}}
 @media(max-width:390px){.home-intro .intro{grid-template-columns:minmax(0,1fr) 90px;gap:10px}.home-intro .portrait{width:90px}}
+
+/* Personal page: a single compact introductory heading. */
+h1.personal-lead{font-size:clamp(24px,3vw,30px);line-height:1.45;letter-spacing:-.015em;margin:0 0 14px}
