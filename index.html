@@ -1,0 +1,15 @@
+---
+layout: v2
+title: Home
+nav: home
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+description: Boyuan Zhang (张博源) is a Ph.D. student in Computer Science at Johns Hopkins University, studying causal inference, statistics, machine learning, and AI evaluation.
+---
+<div class="home-intro"><section class="intro" aria-labelledby="name"><img class="portrait" src="{{ site.asset_origin }}{{ site.baseurl }}{{ site.data.profile.portrait }}" alt="Portrait of Boyuan Zhang" width="750" height="1000"><div class="identity"><h1 id="name" class="bilingual-name"><span class="name-en">{{ site.data.profile.name }}</span> <span class="name-zh" lang="zh-CN">{{ site.data.profile.name_zh }}</span></h1><p class="affiliation">Ph.D. Student in Computer Science<br>Johns Hopkins University</p><div class="profile-links">{% for link in site.data.profile.links %}{% if link.label == 'CV' %}<a href="{{ site.baseurl }}/cv/">CV</a>{% else %}<a href="{{ link.url }}">{{ link.label }}</a>{% endif %}{% endfor %}</div><p class="keywords">{{ site.data.profile.keywords }}</p></div></section>
+<div class="bio"><p>I am a Ph.D. student in Computer Science at <a href="https://www.cs.jhu.edu/">Johns Hopkins University</a>, advised by Professor <a href="https://www.michaelkoberst.com/">Michael Oberst</a>. Previously, I received my M.S. in Statistics from Stanford University and my B.A. in Computer and Data Science from New York University.</p><p>My research interests lie at the intersection of <strong>causal inference, statistics, and machine learning</strong>. I am broadly interested in developing principled statistical and causal methodologies for learning and inference from complex data.</p><p>Recently, I have become particularly interested in the statistical and causal foundations of <strong>AI evaluation</strong>, including how we can reliably evaluate learning systems, interventions, and their impacts on real-world decision-making.</p></div>
+</div>
+<section class="section" aria-labelledby="selected"><h2 id="selected">Selected Publications</h2>{% for pub in site.data.publications %}{% if pub.featured %}{% include publication.html %}{% endif %}{% endfor %}<a class="more" href="{{ site.baseurl }}/research/#publications">View all publications <span aria-hidden="true">→</span></a></section>
+<section class="section" aria-labelledby="current"><h2 id="current">Current Research</h2><div class="topics">{% for topic in site.data.research %}{% include topic.html %}{% endfor %}</div><a class="more" href="{{ site.baseurl }}/research/#current">More about my research <span aria-hidden="true">→</span></a></section>

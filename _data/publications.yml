@@ -1,0 +1,25 @@
+- id: c2g
+  title: Inference and Estimation with Unidentifiable Latent Treatment Effects
+  authors:
+  - Christopher Tosh
+  - Boyuan Zhang
+  - Wesley Tansey
+  venue: NeurIPS 2026
+  featured: true
+  summary: We develop empirical Bayes methods for detecting individual treatment responders and controlling the false discovery rate, even in settings where latent treatment effects are not identifiable.
+  detail: The causal two-groups model extends the classical two-groups model to observational treatment settings. We study an identifiable additive-effect model and an unidentifiable nonparametric model, develop procedures for responder selection, and construct intervals for causal estimands in the latter setting.
+  links:
+  - label: OpenReview
+    url: https://openreview.net/forum?id=C3vudFgQi2
+  - label: arXiv (earlier version)
+    url: https://arxiv.org/abs/2502.08776
+  - label: Code
+    url: https://github.com/tansey-lab/causal2groups
+  bibtex: "@inproceedings{tosh2026inference,\n  title = {Inference and Estimation with Unidentifiable Latent Treatment Effects},\n  author = {Tosh, Christopher and Zhang, Boyuan and Tansey, Wesley},\n  booktitle = {Advances in Neural Information Processing Systems},\n  year = {2026}\n}"
+  figures:
+  - path: /assets/figures/c2g-model.png
+    alt: 'Causal two-groups model: X points to T, H and Y; T points to H, and H points to Y. H is latent.'
+    caption: Causal two-groups model (Fig. 1e)
+  - path: /assets/figures/c2g-nonidentifiability.png
+    alt: Two latent mixture decompositions with 30% and 60% responders yield the same observed treated density.
+    caption: Nonidentifiability of the latent mixture (illustration from lab presentation)

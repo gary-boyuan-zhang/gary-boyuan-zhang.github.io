@@ -1,0 +1,9 @@
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="{{ site.baseurl }}/">Boyuan Zhang</a>
+<nav aria-label="Main navigation">
+<a href="{{ site.baseurl }}/" {% if page.nav == 'home' %}aria-current="page"{% endif %}>Home</a>
+<a href="{{ site.baseurl }}/research/" {% if page.nav == 'research' %}aria-current="page"{% endif %}>Research</a>
+<a href="{{ site.baseurl }}/cv/" {% if page.nav == 'cv' %}aria-current="page"{% endif %}>CV</a>
+<a href="{{ site.baseurl }}/personal/" {% if page.nav == 'personal' %}aria-current="page"{% endif %}>Personal <span class="nav-compass" aria-hidden="true">🧭</span></a>
+<button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.1A8.5 8.5 0 0 1 8.9 4a8.5 8.5 0 1 0 11.1 11.1Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+</nav></div></header>

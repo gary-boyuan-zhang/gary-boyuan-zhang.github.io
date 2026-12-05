@@ -1,0 +1,20 @@
+name: Boyuan Zhang
+name_zh: 张博源
+affiliation: Ph.D. Student in Computer Science
+institution: Johns Hopkins University
+email: boyuan.zhang@cs.jhu.edu
+portrait: /images/profile.jpg
+cv: /files/CV.pdf
+cv_updated: August 2026
+keywords: Causal Inference · Statistics · Machine Learning · AI Evaluation
+links:
+- label: Email
+  url: mailto:boyuan.zhang@cs.jhu.edu
+- label: Google Scholar
+  url: https://scholar.google.com/citations?user=8vND9lMAAAAJ
+- label: GitHub
+  url: https://github.com/gary-boyuan-zhang
+- label: LinkedIn
+  url: https://www.linkedin.com/in/gary-boyuan-zhang
+- label: CV
+  url: /cv/

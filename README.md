@@ -1,31 +1,15 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Boyuan Zhang — Academic website v2.4
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+Responsive academic website for GitHub Pages. The four main pages are Home, Research, CV, and Personal. The former /misc/ URL redirects to /personal/, and /about/ and /about.html redirect to Home.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+## Updating the new site
+- `_data/profile.yml`: profile metadata, links, and CV date. Edit `index.html` for the biography.
+- `_data/publications.yml`: publication list; set `featured: true` for homepage selections. The optional `figures` list supports path, alt and caption. BibTeX is provisional pending final proceedings metadata.
+- `_data/research.yml`, `_data/previous.yml`, `_data/personal.yml`: research topics, past projects, photographs and map.
+- `files/CV.pdf`: update when ready; `files/archive/CV-2026-08.pdf` preserves the existing PDF.
+- `assets/css/v2.css`: new design system, responsive layout and dark mode. The new layout and header/footer have v2-specific names to avoid collisions with legacy AcademicPages routes.
 
-# Instructions
+## Local build
+Run `bundle install` and `bundle exec jekyll serve`, or `bundle exec jekyll build` to generate _site. Existing GitHub Pages configuration and legacy content remain in place to preserve prior URLs. The four primary pages use the new layout; legacy pages retain their original templates. The original images and downloadable files are unchanged.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
-
-See more info at https://academicpages.github.io/
-
-## To run locally (not on GitHub Pages, to serve on your own computer)
-
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
-
-# Changelog -- bugfixes and enhancements
-
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
-
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+The new site uses EB Garamond for the English name, system Kaiti fallbacks for the Chinese name, Source Serif 4 headings and Source Sans 3 body text. The 4:5 portrait uses CSS cropping. The two C2G figures are taken from the revised manuscript and November 2026 lab presentation respectively.

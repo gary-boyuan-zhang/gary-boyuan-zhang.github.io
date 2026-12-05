@@ -1,0 +1,11 @@
+---
+layout: v2
+title: Research
+nav: research
+permalink: /research/
+description: Current research, publications, and previous projects in causal inference and statistics.
+---
+<div class="page-intro"><h1>Research</h1><p class="subtitle">Causal inference, statistical methodology, and the evaluation of learning systems and interventions.</p><nav class="section-nav" aria-label="Research sections"><a href="#current">Current Research</a><a href="#publications">Publications &amp; Preprints</a><a href="#previous">Previous &amp; Other Research</a></nav></div>
+<section class="section" id="current"><h2>Current Research</h2><div class="topics">{% for topic in site.data.research %}{% include topic.html %}{% endfor %}</div></section>
+<section class="section" id="publications"><h2>Publications &amp; Preprints</h2>{% for pub in site.data.publications %}{% include publication.html %}{% endfor %}</section>
+<section class="section" id="previous"><h2>Previous &amp; Other Research</h2>{% for project in site.data.previous %}<article class="archive"><h3>{{ project.title }}</h3><p class="meta">{{ project.affiliation }} · {{ project.credits }}</p><p>{{ project.description }}</p>{% if project.url %}<a class="small" href="{{ project.url }}">Project repository</a>{% endif %}</article>{% endfor %}</section>
