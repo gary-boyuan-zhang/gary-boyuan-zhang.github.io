@@ -14,9 +14,7 @@
 
     Our results include responder selection with false discovery rate guarantees, sharp bounds on causal effects, and robustness to certain forms of unmeasured confounding. We demonstrate the framework through simulations and an application to cancer immunotherapy.
   links:
-  - label: OpenReview
-    url: https://openreview.net/forum?id=C3vudFgQi2
-  - label: arXiv (earlier version)
+  - label: Paper
     url: https://arxiv.org/abs/2502.08776
   - label: Code
     url: https://github.com/tansey-lab/causal2groups

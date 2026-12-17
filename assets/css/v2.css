@@ -23,15 +23,15 @@
 @media(max-width:650px){.bilingual-name{column-gap:12px;row-gap:5px}.name-en{font-size:36px}.name-zh{font-size:22px}}
 @media(max-width:390px){.name-en{font-size:30px}.name-zh{font-size:21px}}
 
-/* v2.4: compact 4:5 portrait, integrated biography on Home. */
+/* Home: responsive 4:5 portrait, integrated biography. */
 .home-intro{display:flow-root}
 .home-intro .intro{display:block;margin-bottom:14px}
-.home-intro .portrait{float:right;width:180px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;margin:2px 24px 14px 30px}
-.home-intro .bio{max-width:none}
+.home-intro .portrait{float:right;width:clamp(180px,24vw,230px);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;margin:2px 12px 14px 28px}
+.home-intro .bio{max-width:none}.home-intro .advisor-name{white-space:nowrap}
 .home-intro .keywords{margin-top:16px}
 .home-intro .profile-links{gap:6px 15px}
-@media(max-width:650px){.home-intro .intro{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:14px;align-items:start;margin-bottom:16px}.home-intro .intro>.portrait{grid-column:2;grid-row:1;float:none;width:110px;margin:3px 0 0;align-self:start}.home-intro .intro>.identity{grid-column:1;grid-row:1}.home-intro .keywords{margin-top:12px}}
-@media(max-width:390px){.home-intro .intro{grid-template-columns:minmax(0,1fr) 90px;gap:10px}.home-intro .portrait{width:90px}}
+@media(max-width:650px){.home-intro .intro{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:14px;align-items:start;margin-bottom:16px}.home-intro .intro>.portrait{grid-column:2;grid-row:1;float:none;width:120px;margin:3px 0 0;align-self:start}.home-intro .intro>.identity{grid-column:1;grid-row:1}.home-intro .keywords{margin-top:12px}}
+@media(max-width:390px){.home-intro .intro{grid-template-columns:minmax(0,1fr) 96px;gap:10px}.home-intro .intro>.portrait{width:96px}}
 
 /* Personal page: a single compact introductory heading. */
 h1.personal-lead{font-size:clamp(24px,3vw,30px);line-height:1.45;letter-spacing:-.015em;margin:0 0 14px}
