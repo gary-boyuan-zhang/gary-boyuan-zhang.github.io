@@ -6,7 +6,10 @@
   - Wesley Tansey
   venue: NeurIPS 2026
   featured: true
-  summary: What can we learn about individual treatment responses when response status is unobserved? We develop a causal empirical Bayes framework that enables statistically principled responder selection and partial identification of causal effects, even when the underlying model is unidentifiable.
+  summary: |
+    When only an unknown subset of treated individuals responds to treatment, what can we reliably infer about who responded, how many responded, and the magnitude of their treatment effects?
+
+    We introduce the causal two-groups (C2G) model to accommodate confounding and latent treatment response. Despite the nonidentifiability of the underlying model, we show how to select responders with false discovery rate guarantees and derive informative bounds on treatment effects among responders and the proportion of individuals who responded.
   detail: |
     When only an unknown subset of treated individuals experiences a treatment effect, distinguishing responders from nonresponders and estimating the magnitude of their effects becomes a challenging causal inference problem.
 
@@ -20,9 +23,5 @@
     url: https://github.com/tansey-lab/causal2groups
   bibtex: "@inproceedings{tosh2026inference,\n  title = {Inference and Estimation with Unidentifiable Latent Treatment Effects},\n  author = {Tosh, Christopher and Zhang, Boyuan and Tansey, Wesley},\n  booktitle = {Advances in Neural Information Processing Systems},\n  year = {2026}\n}"
   figures:
-  - path: /assets/figures/c2g-model.png
-    alt: 'Causal two-groups model: X points to T, H and Y; T points to H, and H points to Y. H is latent.'
-    caption: Causal two-groups model (Fig. 1e)
-  - path: /assets/figures/c2g-nonidentifiability.png
-    alt: Two latent mixture decompositions with 30% and 60% responders yield the same observed treated density.
-    caption: Nonidentifiability of the latent mixture (illustration from lab presentation)
+  - path: /assets/figures/c2g-publication.png
+    alt: 'Causal two-groups model and two latent mixture decompositions with 30% and 60% responders that yield the same observed distributions.'

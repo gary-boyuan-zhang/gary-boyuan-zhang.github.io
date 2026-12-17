@@ -39,3 +39,7 @@ h1.personal-lead{font-size:clamp(24px,3vw,30px);line-height:1.45;letter-spacing:
 /* Orienteering accents: decorative emoji with compact navigation spacing. */
 .nav-compass{font-size:.9em;vertical-align:baseline;display:inline-block}.header-inner nav a{white-space:nowrap}.personal-emoji{font-size:.75em;vertical-align:baseline;white-space:nowrap}
 @media(max-width:390px){.header-inner nav{gap:9px;flex-wrap:wrap;justify-content:center}}
+
+/* Single composite publication figure: use the full column and remain readable on mobile. */
+.pub-visuals.pub-visuals-single{flex-basis:38%;grid-template-columns:minmax(0,1fr)}.pub-visuals.pub-visuals-single .pub-figure:first-child img{max-width:100%;width:100%}.pub-figure-link{display:block}.pub-summary p{margin-bottom:10px}.pub-summary p:last-child{margin-bottom:0}
+@media(max-width:650px){.pub-visuals.pub-visuals-single{flex-basis:auto;width:100%;max-width:500px;align-self:center;grid-template-columns:minmax(0,1fr)}}
