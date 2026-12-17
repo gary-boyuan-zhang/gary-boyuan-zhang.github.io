@@ -1,2 +1,2 @@
-<article class="topic" id="{{ topic.id }}"><h3>{% if page.nav == 'home' %}<a href="{{ site.baseurl }}/research/#{{ topic.id }}">{{ topic.title }}</a>{% else %}{{ topic.title }}{% endif %}</h3>
+<article class="topic" id="{{ topic.id }}"><h3>{% if page.nav == 'home' %}<a href="{{ site.baseurl }}/research/#{{ topic.research_anchor | default: topic.id }}">{{ topic.title }}</a>{% else %}{{ topic.title }}{% endif %}</h3>
 {% if page.nav == 'home' %}<p>{{ topic.short }}</p>{% else %}<p class="question">{{ topic.question }}</p><p>{{ topic.long }}</p><p class="tags">{{ topic.tags }}</p>{% endif %}</article>

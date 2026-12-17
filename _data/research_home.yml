@@ -1,0 +1,10 @@
+- id: adaptive-interventions
+  research_anchor: ai-evaluation
+  title: Causal Evaluation of Personalized and Adaptive Interventions
+  short: Developing statistical frameworks for evaluating personalized and continually evolving interventions under adaptive development and sequential experimentation.
+- id: ai-evaluation
+  title: Offline-to-Online Evaluation of AI Systems
+  short: Developing statistical frameworks for bridging offline evaluation evidence and online performance of AI systems, and for the causal evaluation of AI-assisted decision-making.
+- id: causal-methods
+  title: Causal Inference Methodology
+  short: Developing statistical and machine learning methods for causal estimation and inference in complex settings, with interests in semiparametric inference, robust estimation, and causal mediation.
