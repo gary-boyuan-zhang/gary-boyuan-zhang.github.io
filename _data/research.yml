@@ -1,6 +1,6 @@
 - id: adaptive-interventions
   title: Causal Evaluation of Personalized and Adaptive Interventions
-  question: How can we reliably evaluate interventions that are personalized and continually updated as new evidence becomes available?
+  question: How can we reliably evaluate personalized interventions that are continually updated as new evidence becomes available?
   short: Developing statistical frameworks for evaluating personalized and continually evolving interventions under adaptive development and sequential experimentation.
   long: I am interested in developing statistical and causal frameworks for evaluating personalized and continually evolving interventions, particularly how evidence accumulated across successive intervention versions can inform reliable assessments of their effectiveness and improvement over time.
   tags: Personalized interventions · Adaptive interventions · Sequential experimentation
