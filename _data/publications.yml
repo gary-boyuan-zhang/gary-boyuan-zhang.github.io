@@ -7,15 +7,13 @@
   venue: NeurIPS 2026
   featured: true
   summary: |
-    When only an unknown subset of treated individuals responds to treatment, what can we reliably infer about who responded, how many responded, and the magnitude of their treatment effects?
+    What can we infer about treatment responders and their causal effects when response status is unobserved?
 
-    We introduce the causal two-groups (C2G) model to accommodate confounding and latent treatment response. Despite the nonidentifiability of the underlying model, we show how to select responders with false discovery rate guarantees and derive informative bounds on treatment effects among responders and the proportion of individuals who responded.
+    We introduce the causal two-groups (C2G) model, enabling responder selection with false discovery rate guarantees and partial identification of treatment effects and responder proportions despite model nonidentifiability.
   detail: |
-    When only an unknown subset of treated individuals experiences a treatment effect, distinguishing responders from nonresponders and estimating the magnitude of their effects becomes a challenging causal inference problem.
+    When only a subset of treated individuals experiences a treatment effect, and we observe their outcomes but not whether they were affected by treatment, what can we reliably infer about who responded and the magnitude of treatment effects?
 
-    We introduce the causal two-groups (C2G) model, extending classical empirical Bayes multiple testing to settings with confounding and latent treatment response. We establish identifiability under a semiparametric additive-effect model and show that, even without point identification in the fully nonparametric model, meaningful statistical inference remains possible.
-
-    Our results include responder selection with false discovery rate guarantees, sharp bounds on causal effects, and robustness to certain forms of unmeasured confounding. We demonstrate the framework through simulations and an application to cancer immunotherapy.
+    We introduce the causal two-groups (C2G) model, which generalizes the classical two-groups framework to accommodate confounding in treatment assignment, response status, and outcomes. We show that despite the non-identifiability of the latent response model, we can select treatment responders with false discovery rate guarantees and derive informative bounds on treatment effects among responders and the proportion of individuals who responded.
   links:
   - label: Paper
     url: https://arxiv.org/abs/2502.08776
