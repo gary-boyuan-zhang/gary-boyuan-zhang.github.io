@@ -1,12 +1,18 @@
-- id: causal-methods
-  title: Statistical Methods for Causal Inference
-  question: How can we conduct reliable causal inference in complex, high-dimensional settings?
-  short: Developing statistical and machine learning methods for causal estimation and inference, with interests in semiparametric inference, robust estimation, and causal mediation.
-  long: I am interested in developing statistical and machine learning methods for causal inference in settings involving complex nuisance functions, high-dimensional covariates, and heterogeneous treatment effects. In particular, I am interested in how flexible machine learning methods can be combined with principled statistical frameworks to enable reliable estimation and inference for causal quantities, including direct and indirect effects.
-  tags: Semiparametric inference · Robust estimation · Causal mediation
+- id: adaptive-interventions
+  title: Causal Evaluation of Personalized and Adaptive Interventions
+  question: How can we reliably evaluate interventions that are personalized and continually updated as new evidence becomes available?
+  short: Developing statistical frameworks for evaluating personalized and continually evolving interventions under adaptive development and sequential experimentation.
+  long: I am interested in developing statistical and causal frameworks for evaluating personalized and continually evolving interventions, particularly how evidence accumulated across successive intervention versions can inform reliable assessments of their effectiveness and improvement over time.
+  tags: Personalized interventions · Adaptive interventions · Sequential experimentation
 - id: ai-evaluation
-  title: Causal Evaluation of Learning Systems and Interventions
-  question: How can we reliably evaluate learning systems and interventions in complex and evolving environments?
-  short: Developing statistical and causal frameworks for evaluating learning systems and interventions, with interests in human–AI decision-making, real-world effectiveness, and evaluation in evolving environments.
-  long: I am interested in developing statistical and causal frameworks for evaluating learning systems and interventions beyond predictive performance. In particular, I seek to understand how these systems affect human decision-making and downstream outcomes, and how their effectiveness changes as they evolve with new data and evidence. My interests include evaluation under limited information, human–AI interactions, and sequential experimentation.
-  tags: AI evaluation · Human–AI decision-making · Partial identification · Sequential experimentation
+  title: Offline-to-Online Evaluation of AI Systems
+  question: When and how can offline evaluation evidence inform the online performance and real-world impact of AI systems?
+  short: Developing statistical frameworks for bridging offline evaluation evidence and online performance of AI systems, and for the causal evaluation of AI-assisted decision-making.
+  long: I am interested in developing statistical frameworks for bridging offline evaluation and online performance through adaptive benchmarking, as well as causal methods for evaluating the impact of AI assistance on human decisions and downstream outcomes.
+  tags: Adaptive benchmarks · Offline-to-online evaluation · Human–AI decision-making
+- id: causal-methods
+  title: Causal Inference Methodology
+  question: How can we conduct reliable causal estimation and inference in complex, high-dimensional settings?
+  short: Developing statistical and machine learning methods for causal estimation and inference in complex settings, with interests in semiparametric inference, robust estimation, and causal mediation.
+  long: I am interested in developing principled statistical frameworks that leverage flexible machine learning methods to accommodate the complexities of real-world data while preserving rigorous statistical guarantees for causal estimation and inference.
+  tags: Semiparametric inference · Robust estimation · Causal mediation
